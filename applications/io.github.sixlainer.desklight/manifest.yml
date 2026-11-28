@@ -1,0 +1,13 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/Sixlainer/desklight.git
+    commit_sha: 4fe0fb3821d1b9641413cb134de0c13737ec591d  # v1.0.0
+category: smart-home
+short_description: "A dimmer for your Home Assistant lights: brightness and colour temperature on the wheel, off and on with Start/Pause."
+description: "@DESCRIPTION.md"
+changelog: "First release: brightness, colour temperature, off and on, several lights at once and a demo."
+screenshots:
+  - screenshots/bright.png
+  - screenshots/warm.png
+  - screenshots/off.png
