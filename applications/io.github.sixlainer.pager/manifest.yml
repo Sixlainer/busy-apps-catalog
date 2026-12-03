@@ -1,0 +1,14 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/Sixlainer/pager.git
+    commit_sha: 7af1470cfde813b15938fd59d437370160e26a59  # v1.0.0
+category: social
+short_description: "Telegram messages on your BUSY Bar: friends write to your bot, the text rolls by, you answer with a reaction."
+description: "@DESCRIPTION.md"
+changelog: "First release: messages in Latin and Cyrillic, colour emoji, reactions, a clock with unread dots and a demo."
+screenshots:
+  - screenshots/message.png
+  - screenshots/emoji.png
+  - screenshots/reactions.png
+  - screenshots/clock.png
