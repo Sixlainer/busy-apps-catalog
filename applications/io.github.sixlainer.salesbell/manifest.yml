@@ -1,0 +1,14 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/Sixlainer/salesbell.git
+    commit_sha: ab1e235992aa6c2eaf614a4732683920c087023c
+category: productivity
+short_description: "A fanfare and a rain of coins for every sale in your Stripe account, and today's revenue at a glance."
+description: "@DESCRIPTION.md"
+changelog: "First release: sale fanfare with coins, today, 7 and 30 days, balance, daily goal and a demo."
+screenshots:
+  - screenshots/today.png
+  - screenshots/sale.png
+  - screenshots/week.png
+  - screenshots/month.png
